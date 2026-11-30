@@ -1,0 +1,24 @@
+{
+  "duration_seconds": 22.64,
+  "fps": 25.0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "decoded_frames": 566,
+  "bytes": 480514,
+  "sha256": "b0bf67ae2ec22b5d51f2b8bffc345310dd3c0efd2739c79a0c37830a6a4a868c",
+  "audio": false,
+  "subtitles": false,
+  "data": "explicitly synthetic",
+  "model": "qwen3.7-flash",
+  "actual_api_calls": 2,
+  "checks": {
+    "expense_yuan": 6691,
+    "refund_yuan": 43,
+    "net_yuan": 6648,
+    "friend_payment_retained": true,
+    "same_amount_not_automatically_deleted": true
+  },
+  "source": "actual browser UI captures; unmodified replies after accounting prompt correction"
+}

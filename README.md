@@ -17,7 +17,7 @@
 |材料|位置与核验方法|
 |---|---|
 |源码与可运行原型|当前仓库；按下方步骤在本机运行，入口为 `run.py`，Windows可用 `start.ps1`|
-|演示材料|[演示视频（完整版，4分25秒）](docs/demo_full.mp4)、[构造数据补充演示](docs/demo.mp4)、[演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[构造数据演示导出账本](docs/demo_video_账本.xlsx)|
+|演示材料|[演示视频（完整版，4分25秒）](docs/demo_full.mp4)、[演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[构造数据演示导出账本](docs/demo_video_账本.xlsx)|
 |知账助手对话|[真实模型问答操作视频](docs/demo_assistant.mp4)，展示账本汇总查询及朋友转账、同额消费的核对解释；视频仅使用构造数据|
 |截图上传演示|[截图草稿与字段补改](docs/SCREENSHOTS.md)、[截图演示导出](docs/demo_screenshot_核对后账本.xlsx)|
 |实验与失败案例|[实验说明](docs/EVALUATION.md)、[机器可读指标](results/metrics.json)、[工作流对照](results/workflow_evaluation.json)|

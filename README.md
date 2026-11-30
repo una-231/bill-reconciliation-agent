@@ -2,7 +2,13 @@
 
 把微信、支付宝账单汇在一起，厘清消费、转账、退款和重复记录。系统发现不确定项后暂停，请用户核对，再更新账本并保留修改记录。
 
-> 公开样例全部为**明确标注的构造账单**，不是用户真实支付记录。构造数据指标不能代表真实账单效果。
+> 训练、测试及可下载账单样例使用**明确标注的构造数据**。完整版演示视频另包含经提供者授权公开的4张微信、支付宝真实截图，用于展示截图核对流程；构造数据指标不能代表真实账单效果。
+
+## 演示视频
+
+**[演示视频（完整版，4分25秒）](docs/demo_full.mp4)**
+
+实际操作展示知账助手对话、随意文字输入与缺失信息补问、2张微信和2张支付宝截图上传、字段补改、退款与重复核对及账本导出。无旁白、字幕或说明页。
 
 ![账本概览：完整布局与字体调整（实际构造数据）](docs/screenshots/07_完整布局与字体调整.jpg)
 
@@ -11,13 +17,13 @@
 |材料|位置与核验方法|
 |---|---|
 |源码与可运行原型|当前仓库；按下方步骤在本机运行，入口为 `run.py`，Windows可用 `start.ps1`|
-|演示材料|[功能演示视频（MP4，3分35秒）](docs/demo.mp4)、[演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[视频实际导出账本](docs/demo_video_账本.xlsx)|
+|演示材料|[演示视频（完整版，4分25秒）](docs/demo_full.mp4)、[构造数据补充演示](docs/demo.mp4)、[演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[构造数据演示导出账本](docs/demo_video_账本.xlsx)|
 |知账助手对话|[真实模型问答操作视频](docs/demo_assistant.mp4)，展示账本汇总查询及朋友转账、同额消费的核对解释；视频仅使用构造数据|
 |截图上传演示|[截图草稿与字段补改](docs/SCREENSHOTS.md)、[截图演示导出](docs/demo_screenshot_核对后账本.xlsx)|
 |实验与失败案例|[实验说明](docs/EVALUATION.md)、[机器可读指标](results/metrics.json)、[工作流对照](results/workflow_evaluation.json)|
 |复用组件|[版本、来源、许可及Skill行为核验](docs/COMPONENTS.md)|
 |回归与演示复验|[测试记录](results/test_verification.json)、[65条构造账单完整复验](results/demo_replay.json)|
-|授权真实样例|[仅含汇总的兼容性说明](results/real_sample_compatibility_summary.json)；原图和逐笔数据不公开|
+|授权真实样例|[兼容性汇总](results/real_sample_compatibility_summary.json)；完整版视频展示经授权的4张截图，独立原图、原始账单文件及本地数据库不随仓库发布|
 
 报告PDF及Word单独在本地提交，不存放于GitHub。固定交付版本为 [course-20261125-screenshots](https://github.com/una-231/bill-reconciliation-agent/tree/course-20261125-screenshots)，可[下载该版本源码](https://github.com/una-231/bill-reconciliation-agent/archive/refs/tags/course-20261125-screenshots.zip)。
 

@@ -11,7 +11,7 @@
 |材料|位置与核验方法|
 |---|---|
 |源码与可运行原型|当前仓库；按下方步骤在本机运行，入口为 `run.py`，Windows可用 `start.ps1`|
-|演示材料|[三分钟演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[实际导出账本](docs/demo_核对后账本.xlsx)|
+|演示材料|[功能演示视频（MP4，3分35秒）](docs/demo.mp4)、[演示路线](docs/DEMO.md)、[运行截图](docs/screenshots/)、[视频实际导出账本](docs/demo_video_账本.xlsx)|
 |截图上传演示|[截图草稿与字段补改](docs/SCREENSHOTS.md)、[截图演示导出](docs/demo_screenshot_核对后账本.xlsx)|
 |实验与失败案例|[实验说明](docs/EVALUATION.md)、[机器可读指标](results/metrics.json)、[工作流对照](results/workflow_evaluation.json)|
 |复用组件|[版本、来源、许可及Skill行为核验](docs/COMPONENTS.md)|

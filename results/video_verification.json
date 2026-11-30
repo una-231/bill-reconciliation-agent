@@ -1,0 +1,188 @@
+{
+  "video": "docs/demo.mp4",
+  "duration_seconds": 214.64,
+  "resolution": [
+    1600,
+    900
+  ],
+  "fps": 25.0,
+  "decoded_frames": 5366,
+  "bytes": 3953587,
+  "audio": false,
+  "captions": false,
+  "narration": false,
+  "data": "explicitly synthetic",
+  "export_sheet_rows": {
+    "核对后账本": 65,
+    "待核对记录": 0,
+    "排除记录": 5,
+    "全部记录": 70,
+    "修改记录": 9
+  },
+  "net_expense_yuan": 6792.5,
+  "clips": [
+    {
+      "label": "首页",
+      "start": 0.0,
+      "end": 4.8
+    },
+    {
+      "label": "选择微信账单",
+      "start": 4.8,
+      "end": 8.95
+    },
+    {
+      "label": "微信文件导入",
+      "start": 8.95,
+      "end": 15.73
+    },
+    {
+      "label": "支付宝文件入账",
+      "start": 15.73,
+      "end": 22.63
+    },
+    {
+      "label": "查看待核对事项",
+      "start": 22.63,
+      "end": 28.0
+    },
+    {
+      "label": "核对原始信息",
+      "start": 28.0,
+      "end": 33.37
+    },
+    {
+      "label": "确认转账与分类",
+      "start": 33.37,
+      "end": 44.19
+    },
+    {
+      "label": "退款及重复核对",
+      "start": 44.19,
+      "end": 54.2
+    },
+    {
+      "label": "导入截图",
+      "start": 54.2,
+      "end": 61.5
+    },
+    {
+      "label": "截图字段补改",
+      "start": 61.5,
+      "end": 73.07
+    },
+    {
+      "label": "恢复截图草稿",
+      "start": 73.07,
+      "end": 80.41
+    },
+    {
+      "label": "截图逐条核对",
+      "start": 80.41,
+      "end": 91.49
+    },
+    {
+      "label": "处理暂缓记录",
+      "start": 91.49,
+      "end": 99.81
+    },
+    {
+      "label": "截图分类确认",
+      "start": 99.81,
+      "end": 104.27
+    },
+    {
+      "label": "确认分类与异常提示",
+      "start": 104.27,
+      "end": 115.01
+    },
+    {
+      "label": "自然语言随记",
+      "start": 115.01,
+      "end": 122.88
+    },
+    {
+      "label": "补充缺失金额并修正",
+      "start": 122.88,
+      "end": 132.56
+    },
+    {
+      "label": "确认随记入账",
+      "start": 132.56,
+      "end": 143.76
+    },
+    {
+      "label": "随记后续核对",
+      "start": 143.76,
+      "end": 147.87
+    },
+    {
+      "label": "确认异常及查看退款",
+      "start": 147.87,
+      "end": 156.92
+    },
+    {
+      "label": "查看退款匹配依据",
+      "start": 156.92,
+      "end": 162.25
+    },
+    {
+      "label": "查看退款原消费",
+      "start": 162.25,
+      "end": 170.65
+    },
+    {
+      "label": "助手查询退款",
+      "start": 170.65,
+      "end": 177.27
+    },
+    {
+      "label": "实验评估与模型功能",
+      "start": 177.27,
+      "end": 182.59
+    },
+    {
+      "label": "处理轨迹及修改记录",
+      "start": 182.59,
+      "end": 186.72
+    },
+    {
+      "label": "撤销核对修改",
+      "start": 186.72,
+      "end": 190.82
+    },
+    {
+      "label": "撤销后重新核对",
+      "start": 190.82,
+      "end": 200.12
+    },
+    {
+      "label": "导出核对后账本",
+      "start": 200.12,
+      "end": 212.04
+    }
+  ],
+  "llm_calls": 2,
+  "llm_model": "qwen3.7-flash",
+  "estimated_api_cost_cny": 0.0008178,
+  "api_usage": [
+    {
+      "prompt_tokens": 505,
+      "total_tokens": 761,
+      "completion_tokens": 256,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 505
+      }
+    },
+    {
+      "prompt_tokens": 788,
+      "total_tokens": 1231,
+      "completion_tokens": 443,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 788
+      }
+    }
+  ]
+}
